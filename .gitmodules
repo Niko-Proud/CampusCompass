@@ -1,0 +1,7 @@
+[submodule "shared"]
+
+	# Match the existing gitlink path so recursive clones populate the shared Gradle module.
+	path = shared
+
+	# Git pins the commit in the outer index; this URL only tells clones where to obtain it.
+	url = https://github.com/Niko-Proud/shared.git
