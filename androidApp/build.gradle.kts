@@ -20,6 +20,9 @@ dependencies {
 
     implementation(libs.androidx.activity.compose)
 
+    // The Android host uses Core's insets controller to hide only the navigation strip.
+    implementation(libs.androidx.core.ktx)
+
     implementation(libs.compose.uiToolingPreview)
     debugImplementation(libs.compose.uiTooling)
 }
